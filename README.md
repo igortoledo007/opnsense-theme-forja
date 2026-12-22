@@ -1,5 +1,7 @@
 # OPNsense theme: Forja
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=igortoledo007_opnsense-theme-forja&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=igortoledo007_opnsense-theme-forja)
+
 A theme family for the OPNsense web GUI: brushed steel plates, rivets and orange accents, for desktop and mobile, in
 three variants: **forja** (light), **forja-dark** and **forja-auto** (follows the light/dark setting of the system).
 
